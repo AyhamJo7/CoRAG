@@ -1,7 +1,7 @@
 """CoRAG: Adaptive Multi-Step Retrieval for Complex Queries."""
 
 __version__ = "0.1.0"
-__author__ = "AyhamJo77"
+__author__ = "AyhamJo7"
 __email__ = "mhd.ayham.joumran@studium.uni-hamburg.de"
 
 from corag.controller.base import Controller
