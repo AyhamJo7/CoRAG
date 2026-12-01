@@ -4,7 +4,7 @@
 
 ```bash
 # Clone repository
-git clone https://github.com/AyhamJo77/CoRAG.git
+git clone https://github.com/AyhamJo7/CoRAG.git
 cd CoRAG
 
 # Create virtual environment

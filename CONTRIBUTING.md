@@ -14,7 +14,7 @@ guidelines for contributing to the project.
 
 1. Fork and clone the repository:
 ```bash
-git clone https://github.com/AyhamJo77/CoRAG.git
+git clone https://github.com/AyhamJo7/CoRAG.git
 cd CoRAG
 ```
 
